@@ -1,5 +1,6 @@
 *.tex
 *.pdf
+*.zip
 *.aux
 *.log
 *.out
